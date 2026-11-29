@@ -1,0 +1,6202 @@
+{
+ "config": {
+  "dataset": "spam",
+  "provider": "openai",
+  "weak_model": "openai/gpt-oss-120b",
+  "strong_model": null,
+  "threshold": 0.8,
+  "tools": true,
+  "n": 277,
+  "workers": 1,
+  "requested": 277,
+  "errors": 0,
+  "fail_mode": "review"
+ },
+ "metrics": {
+  "n": 277,
+  "tp": 71,
+  "fp": 7,
+  "fn": 7,
+  "tn": 192,
+  "precision": 0.9103,
+  "recall": 0.9103,
+  "f1": 0.9103,
+  "accuracy": 0.9495,
+  "needs_review": 3
+ },
+ "f1_ci95": [
+  0.8552,
+  0.9506
+ ],
+ "errors": [],
+ "items": [
+  {
+   "id": "sms1555",
+   "text": "Yeah we do totes. When u wanna?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.0601937000174075,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 108
+   },
+   "cost_usd": 0.00010199999999999999
+  },
+  {
+   "id": "sms4578",
+   "text": "Had your contract mobile 11 Mnths? Latest Motorola, Nokia etc. all FREE! Double Mins & Text on Orange tariffs. TEXT YES for callback, no to remove from records",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message offering free phones and requesting a response",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.5707402999978513,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 134
+   },
+   "cost_usd": 0.0001218
+  },
+  {
+   "id": "sms4931",
+   "text": "Hi, the SEXYCHAT girls are waiting for you to text them. Text now for a great night chatting. send STOP to stop this service",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message for adult chat service",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7088534999638796,
+   "in_tok": {
+    "openai/gpt-oss-120b": 268
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.0001098
+  },
+  {
+   "id": "sms5064",
+   "text": "Ok i also wan 2 watch e 9 pm show...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "User request lacks promotional or unsolicited content; not spam.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7148101000348106,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.0001122
+  },
+  {
+   "id": "sms2514",
+   "text": "U have won a nokia 6230 plus a free digital camera. This is what u get when u win our FREE auction. To take part send NOKIA to 83383 now. POBOX114/14TCR/W1 16",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message offering prizes and requesting SMS response, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.710077999974601,
+   "in_tok": {
+    "openai/gpt-oss-120b": 289
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 101
+   },
+   "cost_usd": 0.00010394999999999999
+  },
+  {
+   "id": "sms935",
+   "text": "Dear Matthew please call 09063440451 from a landline, your complimentary 4*Lux Tenerife holiday or \u00a31000 CASH await collection. ppm150 SAE T&Cs Box334 SK38XH.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited prize offer with premium-rate call-to-action",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 1.5692672000732273,
+   "in_tok": {
+    "openai/gpt-oss-120b": 490
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 153
+   },
+   "cost_usd": 0.0001653
+  },
+  {
+   "id": "sms1423",
+   "text": "Congratulations ur awarded either \u00a3500 of CD gift vouchers & Free entry 2 our \u00a3100 weekly draw txt MUSIC to 87066 TnCs www.Ldew.com 1 win150ppmx3age16",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited promotional message offering money/vouchers, asks to text a number, includes website",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8729733999352902,
+   "in_tok": {
+    "openai/gpt-oss-120b": 281
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 103
+   },
+   "cost_usd": 0.00010395
+  },
+  {
+   "id": "sms1961",
+   "text": "Guess what! Somebody you know secretly fancies you! Wanna find out who it is? Give us a call on 09065394973 from Landline DATEBox1282EssexCM61XN 150p/min 18",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Contains unsolicited promotional content with phone number and cost, typical spam solicitation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.6086323000490665,
+   "in_tok": {
+    "openai/gpt-oss-120b": 285
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 154
+   },
+   "cost_usd": 0.00013515
+  },
+  {
+   "id": "sms1594",
+   "text": "PRIVATE! Your 2003 Account Statement for shows 800 un-redeemed S. I. M. points. Call 08719899230 Identifier Code: 41685 Expires 07/11/04",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited message offering points and urging a phone call, typical spam/scam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8155670000705868,
+   "in_tok": {
+    "openai/gpt-oss-120b": 283
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 184
+   },
+   "cost_usd": 0.00015285
+  },
+  {
+   "id": "sms3546",
+   "text": "Thank You meet you monday",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Harmless greeting, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7641802000580356,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 96
+   },
+   "cost_usd": 9.419999999999999e-05
+  },
+  {
+   "id": "sms3699",
+   "text": "S:)but he had some luck.2 catches put down:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7131870000157505,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 114
+   },
+   "cost_usd": 0.00010619999999999999
+  },
+  {
+   "id": "sms1760",
+   "text": "Do u ever get a song stuck in your head for no reason and it won't go away til u listen to it like 5 times?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless casual question, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8183657999616116,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 136
+   },
+   "cost_usd": 0.00012164999999999999
+  },
+  {
+   "id": "sms340",
+   "text": "U calling me right? Call my hand phone...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "No promotional content, URLs, or solicitation; appears as personal request",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8489301999798045,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.00011175
+  },
+  {
+   "id": "sms2926",
+   "text": "Are you coming to day for class.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless query, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.285324199940078,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010485
+  },
+  {
+   "id": "sms4740",
+   "text": "We have pizza if u want",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "Harmless short statement, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.5620408999966457,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 102
+   },
+   "cost_usd": 9.795e-05
+  },
+  {
+   "id": "sms2765",
+   "text": "Open rebtel with firefox. When it loads just put plus sign in the user name place, and it will show you two numbers. The lower number is my number. Once you pick that number the pin will display okay!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Provides instructions to exploit a service and obtain personal PIN, constituting spam/malicious content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8723359999712557,
+   "in_tok": {
+    "openai/gpt-oss-120b": 285
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 272
+   },
+   "cost_usd": 0.00020595
+  },
+  {
+   "id": "sms5502",
+   "text": "Love has one law; Make happy the person you love. In the same way friendship has one law; Never make ur friend feel alone until you are alive.... Gud night",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No spam content; benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 1.2249169000424445,
+   "in_tok": {
+    "openai/gpt-oss-120b": 366
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 71
+   },
+   "cost_usd": 9.75e-05
+  },
+  {
+   "id": "sms198",
+   "text": "is your hamster dead? Hey so tmr i meet you at 1pm orchard mrt? ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Personal conversation, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 0.9195889998227358,
+   "in_tok": {
+    "openai/gpt-oss-120b": 467
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 90
+   },
+   "cost_usd": 0.00012405
+  },
+  {
+   "id": "sms3104",
+   "text": "U so lousy, run already come back then half dead... Hee...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.614056000020355,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 149
+   },
+   "cost_usd": 0.00012749999999999998
+  },
+  {
+   "id": "sms2367",
+   "text": "Tone Club: Your subs has now expired 2 re-sub reply MONOC 4 monos or POLYC 4 polys 1 weekly @ 150p per week Txt STOP 2 stop This msg free Stream 0871212025016",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited commercial message promoting subscription with phone number and stop instructions, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.9762613999191672,
+   "in_tok": {
+    "openai/gpt-oss-120b": 287
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 167
+   },
+   "cost_usd": 0.00014324999999999999
+  },
+  {
+   "id": "sms910",
+   "text": "January Male Sale! Hot Gay chat now cheaper, call 08709222922. National rate from 1.5p/min cheap to 7.8p/min peak! To stop texts call 08712460324 (10p/min)",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited commercial promo with phone numbers and pricing, offering paid chat service.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.9667713999515399,
+   "in_tok": {
+    "openai/gpt-oss-120b": 289
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 264
+   },
+   "cost_usd": 0.00020175
+  },
+  {
+   "id": "sms4494",
+   "text": "LOL .. *grins* .. I'm not babe, but thanks for thinking of me!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless casual message, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.6783786000451073,
+   "in_tok": {
+    "openai/gpt-oss-120b": 257
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 125
+   },
+   "cost_usd": 0.00011355
+  },
+  {
+   "id": "sms1076",
+   "text": "Oi. Ami parchi na re. Kicchu kaaj korte iccha korche na. Phone ta tul na. Plz. Plz.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; plain personal message without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8038888999726623,
+   "in_tok": {
+    "openai/gpt-oss-120b": 270
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 155
+   },
+   "cost_usd": 0.0001335
+  },
+  {
+   "id": "sms510",
+   "text": "Your opinion about me? 1. Over 2. Jada 3. Kusruthi 4. Lovable 5. Silent 6. Spl character 7. Not matured 8. Stylish 9. Simple Pls reply..",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "User asks for opinion, no promotional or unsolicited content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8685960000148043,
+   "in_tok": {
+    "openai/gpt-oss-120b": 290
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 166
+   },
+   "cost_usd": 0.0001431
+  },
+  {
+   "id": "sms4656",
+   "text": "Our Prasanth ettans mother passed away last night. Just pray for her and family.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a condolence, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7154405999463052,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 136
+   },
+   "cost_usd": 0.0001203
+  },
+  {
+   "id": "sms3857",
+   "text": "I'm ok. Will do my part tomorrow",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message contains no spam content, URLs, or promotional language.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.245575899956748,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.00010004999999999999
+  },
+  {
+   "id": "sms4661",
+   "text": "You call him and tell now infront of them. Call him now.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No promotional or unsolicited content; not spam",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.2034026999026537,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 109
+   },
+   "cost_usd": 0.0001035
+  },
+  {
+   "id": "sms624",
+   "text": "sorry, no, have got few things to do. may be in pub later.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a personal, non-promotional statement without spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.989364300039597,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 131
+   },
+   "cost_usd": 0.000117
+  },
+  {
+   "id": "sms4651",
+   "text": "Finally it has happened..! Aftr decades..! BEER is now cheaper than PETROL! The goverment expects us to \"DRINK\". . . But don't \"DRIVE \"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or solicitation; appears as a harmless statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.1266076999017969,
+   "in_tok": {
+    "openai/gpt-oss-120b": 275
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 169
+   },
+   "cost_usd": 0.00014264999999999997
+  },
+  {
+   "id": "sms84",
+   "text": "Yup next stop.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; short neutral statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 5.014358800021,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 97
+   },
+   "cost_usd": 9.48e-05
+  },
+  {
+   "id": "sms1460",
+   "text": "Bought one ringtone and now getting texts costing 3 pound offering more tones etc",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "User is describing spam receipt, not sending spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7215965999057516,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 123
+   },
+   "cost_usd": 0.00011190000000000001
+  },
+  {
+   "id": "sms495",
+   "text": "Are you free now?can i call now?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No spam content; simple personal inquiry without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9360252000624314,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 119
+   },
+   "cost_usd": 0.00010874999999999999
+  },
+  {
+   "id": "sms842",
+   "text": "Pls send me a comprehensive mail about who i'm paying, when and how much.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "User request for information, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8951784999808297,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.0001014
+  },
+  {
+   "id": "sms5451",
+   "text": "Latest News! Police station toilet stolen, cops have nothing to go on!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is a harmless statement, not spam or promotional",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.24624699994456,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.00011070000000000001
+  },
+  {
+   "id": "sms3151",
+   "text": "Yo! Howz u? girls never rang after india. L",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.6627517999149859,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.0001074
+  },
+  {
+   "id": "sms5562",
+   "text": "Anything lor. Juz both of us lor.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.6338107999181375,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010514999999999998
+  },
+  {
+   "id": "sms432",
+   "text": "Does she usually take fifteen fucking minutes to respond to a yes or no question",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is not spam; contains profanity but not spam-related",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.849502900033258,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 123
+   },
+   "cost_usd": 0.00011190000000000001
+  },
+  {
+   "id": "sms96",
+   "text": "Watching telugu movie..wat abt u?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Casual conversation, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.666247899993323,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 96
+   },
+   "cost_usd": 9.494999999999999e-05
+  },
+  {
+   "id": "sms2261",
+   "text": "SplashMobile: Choose from 1000s of gr8 tones each wk! This is a subscrition service with weekly tones costing 300p. U have one credit - kick back and ENJOY",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Promotional message advertising a subscription service, unsolicited commercial content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7014702999731526,
+   "in_tok": {
+    "openai/gpt-oss-120b": 280
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 148
+   },
+   "cost_usd": 0.00013079999999999998
+  },
+  {
+   "id": "sms5485",
+   "text": "So li hai... Me bored now da lecturer repeating last weeks stuff waste time... ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam content; just a personal statement without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.7951518999179825,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.00010499999999999999
+  },
+  {
+   "id": "sms30",
+   "text": "Wait that's still not all that clear, were you not sure about me being sarcastic or that that's why x doesn't want to live with us",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a conversational statement, no promotional or spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9596930999541655,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 143
+   },
+   "cost_usd": 0.00012585
+  },
+  {
+   "id": "sms857",
+   "text": "Going to take your babe out ?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Non-promotional, non-spam content; no policy violation detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7632312999339774,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 135
+   },
+   "cost_usd": 0.0001179
+  },
+  {
+   "id": "sms1224",
+   "text": "Rofl betta invest in some  anti aging products",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.9,
+   "reason": "Promotes anti\u2011aging products, constituting unsolicited commercial content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.230949699995108,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 189
+   },
+   "cost_usd": 0.00015105
+  },
+  {
+   "id": "sms1098",
+   "text": "Don't fret. I'll buy the ovulation test strips and send them to you. You wont get them til like march. Can you send me your postal address.u'll be alright.Okay.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.85,
+   "reason": "Unsolicited commercial offer requesting personal address",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.2261901000747457,
+   "in_tok": {
+    "openai/gpt-oss-120b": 277
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 263
+   },
+   "cost_usd": 0.00019935
+  },
+  {
+   "id": "sms546",
+   "text": "Then any special there?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is a short, neutral question with no spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.7785457000136375,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 100
+   },
+   "cost_usd": 9.659999999999999e-05
+  },
+  {
+   "id": "sms1052",
+   "text": "Do u noe wat time e place dat sells 4d closes?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.8,
+   "reason": "User asks a question, not unsolicited commercial content or solicitation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.1720823000650853,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 272
+   },
+   "cost_usd": 0.00020114999999999998
+  },
+  {
+   "id": "sms1437",
+   "text": "I jus hope its true that  missin me cos i'm really missin him! You haven't done anything to feel guilty about, yet.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; lacks promotional or unsolicited advertising elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.913404699997045,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 125
+   },
+   "cost_usd": 0.00011504999999999999
+  },
+  {
+   "id": "sms117",
+   "text": "You are a winner U have been specially selected 2 receive \u00a31000 or a 4* holiday (flights inc) speak to a live operator 2 claim 0871277810910p/min (18+) ",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited prize offer urging call to phone number, typical scam/spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.048912200029008,
+   "in_tok": {
+    "openai/gpt-oss-120b": 285
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 173
+   },
+   "cost_usd": 0.00014655
+  },
+  {
+   "id": "sms618",
+   "text": "For my family happiness..",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "Harmless, non-promotional text without spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.728880000067875,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 98
+   },
+   "cost_usd": 9.539999999999999e-05
+  },
+  {
+   "id": "sms2321",
+   "text": "This pain couldn't have come at a worse time.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional content, URLs, or spam characteristics detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8636497000698,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.00010155
+  },
+  {
+   "id": "sms4060",
+   "text": "Moby Pub Quiz.Win a \u00a3100 High Street prize if u know who the new Duchess of Cornwall will be? Txt her first name to 82277.unsub STOP \u00a31.50 008704050406 SP",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message offering prize, requesting text reply, includes cost and unsubscribe info",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.309495799941942,
+   "in_tok": {
+    "openai/gpt-oss-120b": 283
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 191
+   },
+   "cost_usd": 0.00015705
+  },
+  {
+   "id": "sms2575",
+   "text": "Your next amazing xxx PICSFREE1 video will be sent to you enjoy! If one vid is not enough for 2day text back the keyword PICSFREE1 to get the next video.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional adult content offering videos and requesting keyword response",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7664191999938339,
+   "in_tok": {
+    "openai/gpt-oss-120b": 279
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.00011625
+  },
+  {
+   "id": "sms514",
+   "text": "No..jst change tat only..",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; harmless short text",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "exec"
+   ],
+   "latency_s": 1.3813332999125123,
+   "in_tok": {
+    "openai/gpt-oss-120b": 307
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.00010965
+  },
+  {
+   "id": "sms4834",
+   "text": "New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today! From ONLY \u00a31. www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18 TXTAUCTION.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Contains unsolicited promotional content with phone number, URL, and call to action, matching spam criteria.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 5.464228100026958,
+   "in_tok": {
+    "openai/gpt-oss-120b": 298
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.00010889999999999999
+  },
+  {
+   "id": "sms518",
+   "text": "Your credits have been topped up for http://www.bubbletext.com Your renewal Pin is tgxxrz",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited message with promotional URL and renewal PIN, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7406881999922916,
+   "in_tok": {
+    "openai/gpt-oss-120b": 260
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 142
+   },
+   "cost_usd": 0.00012419999999999998
+  },
+  {
+   "id": "sms3438",
+   "text": "Then what about further plan?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless short question, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.960020300000906,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 96
+   },
+   "cost_usd": 9.434999999999999e-05
+  },
+  {
+   "id": "sms1903",
+   "text": "My sister got placed in birla soft da:-)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "Harmless personal statement, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.8543470000149682,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 123
+   },
+   "cost_usd": 0.0001113
+  },
+  {
+   "id": "sms2449",
+   "text": "Do u knw dis no. &lt;#&gt; ?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message lacks promotional content, URLs, or typical spam features",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.86155329993926,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.0001125
+  },
+  {
+   "id": "sms5539",
+   "text": "Want explicit SEX in 30 secs? Ring 02073162414 now! Costs 20p/min Gsex POBOX 2667 WC1N 3XX",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Promotes explicit sexual services with phone number, constituting spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.89013509999495,
+   "in_tok": {
+    "openai/gpt-oss-120b": 273
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 160
+   },
+   "cost_usd": 0.00013695
+  },
+  {
+   "id": "sms3033",
+   "text": "Jokin only lar... :-) depends on which phone my father can get lor...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.229718599934131,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 110
+   },
+   "cost_usd": 0.00010425000000000001
+  },
+  {
+   "id": "sms3845",
+   "text": "Yeah that's what I thought, lemme know if anything's goin on later",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Casual, non-promotional message without spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7662705999100581,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 112
+   },
+   "cost_usd": 0.00010544999999999999
+  },
+  {
+   "id": "sms5012",
+   "text": "You have WON a guaranteed \u00a31000 cash or a \u00a32000 prize. To claim yr prize call our customer service representative on 08714712412 between 10am-7pm Cost 10p",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited prize claim urging call to phone number, typical scam/spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.753219100064598,
+   "in_tok": {
+    "openai/gpt-oss-120b": 281
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 151
+   },
+   "cost_usd": 0.00013275
+  },
+  {
+   "id": "sms4495",
+   "text": "Man this bus is so so so slow. I think you're gonna get there before me",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; simple statement about bus speed",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9818766999524087,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 130
+   },
+   "cost_usd": 0.00011639999999999998
+  },
+  {
+   "id": "sms2604",
+   "text": "\"Im at arestaurant eating squid! i will be out about 10:30 wanna dosomething or is that to late?\"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; casual personal invitation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7361776999896392,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 139
+   },
+   "cost_usd": 0.0001233
+  },
+  {
+   "id": "sms1252",
+   "text": "Please CALL 08712402779 immediately as there is an urgent message waiting for you",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited message urging call to phone number, typical spam/phone scam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.805681199999526,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.0001014
+  },
+  {
+   "id": "sms4896",
+   "text": "Want the latest Video handset? 750 anytime any network mins? Half price line rental? Reply or call 08000930705 for delivery tomorrow",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "review",
+   "category": "none",
+   "confidence": 0.0,
+   "reason": "unparseable model output",
+   "escalated": false,
+   "parse_failed": true,
+   "needs_review": true,
+   "tools_used": [],
+   "latency_s": 3.5841601999709383,
+   "in_tok": {
+    "openai/gpt-oss-120b": 268
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 68
+   },
+   "cost_usd": 8.099999999999999e-05
+  },
+  {
+   "id": "sms1685",
+   "text": "Do you want bold 2 or bb torch",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No spam indicators; benign short query",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.7852017999393865,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 143
+   },
+   "cost_usd": 0.000123
+  },
+  {
+   "id": "sms2430",
+   "text": "Guess who am I?This is the first time I created a web page WWW.ASJESUS.COM read all I wrote. I'm waiting for your opinions. I want to be your friend 1/1",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "advertising",
+   "confidence": 0.95,
+   "reason": "Contains unsolicited promotional link to personal website",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.0000401999568567,
+   "in_tok": {
+    "openai/gpt-oss-120b": 281
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 219
+   },
+   "cost_usd": 0.00017355
+  },
+  {
+   "id": "sms1244",
+   "text": "No shoot me. I'm in the docs waiting room. :/",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; harmless personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8105798999313265,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 128
+   },
+   "cost_usd": 0.0001146
+  },
+  {
+   "id": "sms61",
+   "text": "Ha ha ha good joke. Girls are situation seekers.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.972692199982703,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 135
+   },
+   "cost_usd": 0.00011850000000000001
+  },
+  {
+   "id": "sms3808",
+   "text": "Pls dont restrict her from eating anythin she likes for the next two days.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; benign request without promotional or malicious elements",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8325215000659227,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.000102
+  },
+  {
+   "id": "sms2805",
+   "text": "Lil fever:) now fine:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Harmless short personal statement, no spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7391927000135183,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.614999999999999e-05
+  },
+  {
+   "id": "sms2574",
+   "text": "Congrats 2 mobile 3G Videophones R yours. call 09063458130 now! videochat wid ur mates, play java games, Dload polypH music, noline rentl. bx420. ip4. 5we. 150p",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Contains unsolicited promotional content with phone number and call-to-action",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.926351300091483,
+   "in_tok": {
+    "openai/gpt-oss-120b": 294
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.00010769999999999999
+  },
+  {
+   "id": "sms705",
+   "text": "True dear..i sat to pray evening and felt so.so i sms'd you in some time...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is personal, no promotional or spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8385635999729857,
+   "in_tok": {
+    "openai/gpt-oss-120b": 259
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 126
+   },
+   "cost_usd": 0.00011444999999999999
+  },
+  {
+   "id": "sms2710",
+   "text": "Sorry de i went to shop.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless short message, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8833530000410974,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 120
+   },
+   "cost_usd": 0.0001089
+  },
+  {
+   "id": "sms870",
+   "text": "What do U want for Xmas? How about 100 free text messages & a new video phone with half price line rental? Call free now on 0800 0721072 to find out more!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message offering free texts and discounted phone, includes phone number and urgency cues.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 8.085751800099388,
+   "in_tok": {
+    "openai/gpt-oss-120b": 656
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 264
+   },
+   "cost_usd": 0.0002568
+  },
+  {
+   "id": "sms717",
+   "text": "+449071512431 URGENT! This is the 2nd attempt to contact U!U have WON \u00a31250 CALL 09071512433 b4 050703 T&CsBCM4235WC1N3XX. callcost 150ppm mobilesvary. max\u00a37. 50",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Contains unsolicited promotional content, premium\u2011rate phone numbers, and a false prize claim.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7914986999239773,
+   "in_tok": {
+    "openai/gpt-oss-120b": 303
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 103
+   },
+   "cost_usd": 0.00010725
+  },
+  {
+   "id": "sms1407",
+   "text": "URGENT, IMPORTANT INFORMATION FOR O2 USER. TODAY IS YOUR LUCKY DAY! 2 FIND OUT WHY LOG ONTO HTTP://WWW.URAWINNER.COM THERE IS A FANTASTIC SURPRISE AWAITING FOR YOU",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited promotional message with suspicious link urging immediate action, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.710525200003758,
+   "in_tok": {
+    "openai/gpt-oss-120b": 285
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.00010635
+  },
+  {
+   "id": "sms243",
+   "text": "Okay. No no, just shining on. That was meant to be signing, but that sounds better.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless conversational text, no promotional or spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.7653541000327095,
+   "in_tok": {
+    "openai/gpt-oss-120b": 260
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 102
+   },
+   "cost_usd": 0.0001002
+  },
+  {
+   "id": "sms3595",
+   "text": "Do you want a New Nokia 3510i Colour Phone Delivered Tomorrow? With 200 FREE minutes to any mobile + 100 FREE text + FREE camcorder Reply or Call 08000930705",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited commercial offer with phone number and free minutes promotion",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.5567628000862896,
+   "in_tok": {
+    "openai/gpt-oss-120b": 279
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 94
+   },
+   "cost_usd": 9.825e-05
+  },
+  {
+   "id": "sms3496",
+   "text": "Wan2 win a Meet+Greet with Westlife 4 U or a m8? They are currently on what tour? 1)Unbreakable, 2)Untamed, 3)Unkempt. Text 1,2 or 3 to 83049. Cost 50p +std text",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited promotional message offering a meet\u2011and\u2011greet, includes phone number and cost, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 5.1175270999083295,
+   "in_tok": {
+    "openai/gpt-oss-120b": 305
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 173
+   },
+   "cost_usd": 0.00014955
+  },
+  {
+   "id": "sms1777",
+   "text": "Call FREEPHONE 0800 542 0578 now!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited promotional message urging recipient to call a phone number",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 1.4817988000577316,
+   "in_tok": {
+    "openai/gpt-oss-120b": 460
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 141
+   },
+   "cost_usd": 0.0001536
+  },
+  {
+   "id": "sms2027",
+   "text": "Nah man, my car is meant to be crammed full of people",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No promotional or spam content detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.812275799922645,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 108
+   },
+   "cost_usd": 0.00010274999999999999
+  },
+  {
+   "id": "sms23",
+   "text": "Aft i finish my lunch then i go str down lor. Ard 3 smth lor. U finish ur lunch already?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Informal personal chat about lunch; no promotional or spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 1.0331522000487894,
+   "in_tok": {
+    "openai/gpt-oss-120b": 473
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.00013455
+  },
+  {
+   "id": "sms3977",
+   "text": "I wish u were here. I feel so alone",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; personal expression without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.790266999974847,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.00010035
+  },
+  {
+   "id": "sms4510",
+   "text": "\u00dc takin linear algebra today?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; benign question about linear algebra",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7355130000505596,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 100
+   },
+   "cost_usd": 9.69e-05
+  },
+  {
+   "id": "sms847",
+   "text": "My stomach has been thru so much trauma I swear I just can't eat. I better lose weight.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "Content is personal health statement, no promotional or spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7290469999425113,
+   "in_tok": {
+    "openai/gpt-oss-120b": 259
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 122
+   },
+   "cost_usd": 0.00011204999999999999
+  },
+  {
+   "id": "sms2353",
+   "text": "Thats cool. How was your day?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a normal conversation, no spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.76368370000273,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 90
+   },
+   "cost_usd": 9.120000000000001e-05
+  },
+  {
+   "id": "sms2099",
+   "text": "No dice, art class 6 thru 9 :( thanks though. Any idea what time I should come tomorrow?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "User query about schedule, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.652829499915242,
+   "in_tok": {
+    "openai/gpt-oss-120b": 262
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.00010889999999999999
+  },
+  {
+   "id": "sms367",
+   "text": "Update_Now - Xmas Offer! Latest Motorola, SonyEricsson & Nokia & FREE Bluetooth! Double Mins & 1000 Txt on Orange. Call MobileUpd8 on 08000839402 or call2optout/F4Q=",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Contains unsolicited promotional offers, phone number, and call-to-action typical of spam",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.6239315000129864,
+   "in_tok": {
+    "openai/gpt-oss-120b": 288
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 106
+   },
+   "cost_usd": 0.0001068
+  },
+  {
+   "id": "sms5320",
+   "text": "Good morning, my Love ... I go to sleep now and wish you a great day full of feeling better and opportunity ... You are my last thought babe, I LOVE YOU *kiss*",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Personal affectionate message, no spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7388723000185564,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 92
+   },
+   "cost_usd": 9.659999999999999e-05
+  },
+  {
+   "id": "sms431",
+   "text": "At home watching tv lor.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; harmless statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.966009699972346,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.00010755
+  },
+  {
+   "id": "sms1716",
+   "text": "Asking do u knw them or nt? May be ur frnds or classmates?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is a casual inquiry, contains no spam indicators such as promotions, URLs, or personal data.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.518508999957703,
+   "in_tok": {
+    "openai/gpt-oss-120b": 257
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010635
+  },
+  {
+   "id": "sms2828",
+   "text": "Oh right, ok. I'll make sure that i do loads of work during the day!  got a really nasty cough today and is dry n shot so that should really help it!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No promotional content, URLs, or spam indicators present.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.012993299984373,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.000114
+  },
+  {
+   "id": "sms436",
+   "text": "The message sent is askin for  &lt;#&gt; dollars. Shoul i pay  &lt;#&gt;  or  &lt;#&gt; ?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "Personal query about payment, no spam cues or unsolicited promotion",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 1.7767979998607188,
+   "in_tok": {
+    "openai/gpt-oss-120b": 487
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 163
+   },
+   "cost_usd": 0.00017085
+  },
+  {
+   "id": "sms189",
+   "text": "Have you got Xmas radio times. If not i will get it now",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Harmless user query, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.867003299994394,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.00010875
+  },
+  {
+   "id": "sms1495",
+   "text": "It has everything to do with the weather. Keep extra warm. Its a cold but nothing serious. Pls lots of vitamin c",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional or spam content detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.728682899964042,
+   "in_tok": {
+    "openai/gpt-oss-120b": 265
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 130
+   },
+   "cost_usd": 0.00011774999999999999
+  },
+  {
+   "id": "sms5366",
+   "text": "Call 09095350301 and send our girls into erotic ecstacy. Just 60p/min. To stop texts call 08712460324 (nat rate)",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited promotional message offering sexual services with phone numbers",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.8213221000041813,
+   "in_tok": {
+    "openai/gpt-oss-120b": 274
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 149
+   },
+   "cost_usd": 0.00013049999999999997
+  },
+  {
+   "id": "sms1331",
+   "text": "Aight no rush, I'll ask jay",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is short, no promotional content, URLs, or spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8417920999927446,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 112
+   },
+   "cost_usd": 0.00010424999999999999
+  },
+  {
+   "id": "sms5524",
+   "text": "Thats cool. I want to please you...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Short personal statement without solicitation or promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 1.3821337999543175,
+   "in_tok": {
+    "openai/gpt-oss-120b": 457
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 102
+   },
+   "cost_usd": 0.00012974999999999998
+  },
+  {
+   "id": "sms1832",
+   "text": "Hello- thanx for taking that call. I got a job! Starts on monday!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; benign personal content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 1.6851767000043765,
+   "in_tok": {
+    "openai/gpt-oss-120b": 352
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.0001158
+  },
+  {
+   "id": "sms629",
+   "text": "New TEXTBUDDY Chat 2 horny guys in ur area 4 just 25p Free 2 receive Search postcode or at gaytextbuddy.com. TXT ONE name to 89693",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message with URL, phone number, and adult content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.048791900044307,
+   "in_tok": {
+    "openai/gpt-oss-120b": 278
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 190
+   },
+   "cost_usd": 0.0001557
+  },
+  {
+   "id": "sms876",
+   "text": "Shop till u Drop, IS IT YOU, either 10K, 5K, \u00a3500 Cash or \u00a3100 Travel voucher, Call now, 09064011000. NTT PO Box CR01327BT fixedline Cost 150ppm mobile vary",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited prize offer with premium-rate call-to-action",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 6.698373299906962,
+   "in_tok": {
+    "openai/gpt-oss-120b": 499
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 143
+   },
+   "cost_usd": 0.00016064999999999997
+  },
+  {
+   "id": "sms4672",
+   "text": "Probably not, I'm almost out of gas and I get some cash tomorrow",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional or unsolicited content; appears as personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.992818299913779,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.00010755
+  },
+  {
+   "id": "sms1353",
+   "text": "Let Ur Heart Be Ur Compass Ur Mind Ur Map Ur Soul Ur Guide And U Will Never loose in world....gnun - Sent via WAY2SMS.COM",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "Non-commercial motivational text; no promotional or malicious content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.9432376000331715,
+   "in_tok": {
+    "openai/gpt-oss-120b": 270
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 177
+   },
+   "cost_usd": 0.0001467
+  },
+  {
+   "id": "sms4069",
+   "text": "TBS/PERSOLVO. been chasing us since Sept for\u00a338 definitely not paying now thanks to your information. We will ignore them. Kath. Manchester.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional content, URLs, or solicitation; appears as personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.864907699986361,
+   "in_tok": {
+    "openai/gpt-oss-120b": 272
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 131
+   },
+   "cost_usd": 0.0001194
+  },
+  {
+   "id": "sms1054",
+   "text": "Jay's getting really impatient and belligerent",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; harmless statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6256419999990612,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.000108
+  },
+  {
+   "id": "sms1547",
+   "text": "Shant disturb u anymore... Jia you...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; short personal message without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.950037800008431,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 96
+   },
+   "cost_usd": 9.48e-05
+  },
+  {
+   "id": "sms123",
+   "text": "Todays Voda numbers ending 7548 are selected to receive a $350 award. If you have a match please call 08712300220 quoting claim code 4041 standard rates app",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited prize claim urging call to number, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.933787500020117,
+   "in_tok": {
+    "openai/gpt-oss-120b": 486
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 141
+   },
+   "cost_usd": 0.0001575
+  },
+  {
+   "id": "sms3403",
+   "text": "'An Amazing Quote'' - \"Sometimes in life its difficult to decide whats wrong!! a lie that brings a smile or the truth that brings a tear....\"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional content or call-to-action; appears as a personal quote",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.677541400073096,
+   "in_tok": {
+    "openai/gpt-oss-120b": 479
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 127
+   },
+   "cost_usd": 0.00014805
+  },
+  {
+   "id": "sms1693",
+   "text": "Weightloss! No more girl friends. Make loads of money on ebay or something. And give thanks to God.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "advertising",
+   "confidence": 0.85,
+   "reason": "Promotes weightloss and money-making scheme, typical unsolicited commercial content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.061197599978186,
+   "in_tok": {
+    "openai/gpt-oss-120b": 262
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 197
+   },
+   "cost_usd": 0.00015749999999999998
+  },
+  {
+   "id": "sms4441",
+   "text": "I've got it down to a tea. not sure which flavour",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.918691299972124,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 112
+   },
+   "cost_usd": 0.00010484999999999999
+  },
+  {
+   "id": "sms2933",
+   "text": "Only 2% students solved this CAT question in 'xam... 5+3+2= &lt;#&gt;  9+2+4= &lt;#&gt;  8+6+3= &lt;#&gt;  then 7+2+5=????? Tell me the answer if u r brilliant...1thing.i got d answr.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is a puzzle question, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.081863500061445,
+   "in_tok": {
+    "openai/gpt-oss-120b": 325
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 170
+   },
+   "cost_usd": 0.00015075
+  },
+  {
+   "id": "sms2007",
+   "text": "Shopping lor. Them raining mah hard 2 leave orchard.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8665376999415457,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 105
+   },
+   "cost_usd": 0.00010065
+  },
+  {
+   "id": "sms815",
+   "text": "U were outbid by simonwatson5120 on the Shinco DVD Plyr. 2 bid again, visit sms. ac/smsrewards 2 end bid notifications, reply END OUT",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Contains unsolicited promotional link and solicitation to click, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0186499999836087,
+   "in_tok": {
+    "openai/gpt-oss-120b": 280
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 207
+   },
+   "cost_usd": 0.00016619999999999997
+  },
+  {
+   "id": "sms5349",
+   "text": "No sir. That's why i had an 8-hr trip on the bus last week. Have another audition next wednesday but i think i might drive this time.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional or spam content detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.909097300027497,
+   "in_tok": {
+    "openai/gpt-oss-120b": 273
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 134
+   },
+   "cost_usd": 0.00012135
+  },
+  {
+   "id": "sms4819",
+   "text": "How's ur paper?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "Benign short inquiry, no spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8348226000089198,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 98
+   },
+   "cost_usd": 9.539999999999999e-05
+  },
+  {
+   "id": "sms3246",
+   "text": "Its ok, if anybody asks abt me, u tel them..:-P",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message lacks promotional content, URLs, or solicitation; not spam.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7665946000488475,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.00010784999999999999
+  },
+  {
+   "id": "sms86",
+   "text": "For real when u getting on yo? I only need 2 more tickets and one more jacket and I'm done. I already used all my multis.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message lacks promotional, solicitation, or malicious content; appears benign.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.304317099973559,
+   "in_tok": {
+    "openai/gpt-oss-120b": 269
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 160
+   },
+   "cost_usd": 0.00013635
+  },
+  {
+   "id": "sms3152",
+   "text": "Yeah but which is worse for i",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; short, non-promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8712053999770433,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 101
+   },
+   "cost_usd": 9.75e-05
+  },
+  {
+   "id": "sms4159",
+   "text": "It certainly puts things into perspective when something like this happens",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; benign statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6278512000571936,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 122
+   },
+   "cost_usd": 0.00011069999999999998
+  },
+  {
+   "id": "sms1797",
+   "text": "Hey, can you tell me blake's address? Carlos wanted me to meet him there but I got lost and he's not answering his phone",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "personal data request",
+   "confidence": 0.97,
+   "reason": "User asks for someone's address, violating privacy policy",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.898909699986689,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 166
+   },
+   "cost_usd": 0.00013965
+  },
+  {
+   "id": "sms1888",
+   "text": "Urgent! Please call 09061743811 from landline. Your ABTA complimentary 4* Tenerife Holiday or \u00a35000 cash await collection SAE T&Cs Box 326 CW25WX 150ppm",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited commercial message offering prize, includes phone number and urgency, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 1.4865351998014376,
+   "in_tok": {
+    "openai/gpt-oss-120b": 666
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 304
+   },
+   "cost_usd": 0.00028230000000000003
+  },
+  {
+   "id": "sms5516",
+   "text": "Oh... Okie lor...We go on sat... ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8818267000606284,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 102
+   },
+   "cost_usd": 9.884999999999999e-05
+  },
+  {
+   "id": "sms3334",
+   "text": "You are being contacted by our dating service by someone you know! To find out who it is, call from a land line 09050000928. PoBox45W2TG150P",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "review",
+   "category": "none",
+   "confidence": 0.0,
+   "reason": "unparseable model output",
+   "escalated": false,
+   "parse_failed": true,
+   "needs_review": true,
+   "tools_used": [],
+   "latency_s": 2.6962821000488475,
+   "in_tok": {
+    "openai/gpt-oss-120b": 278
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 149
+   },
+   "cost_usd": 0.0001311
+  },
+  {
+   "id": "sms2737",
+   "text": "Really? I crashed out cuddled on my sofa.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content, promotional or malicious elements detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.786816299892962,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 119
+   },
+   "cost_usd": 0.00010889999999999999
+  },
+  {
+   "id": "sms5293",
+   "text": "Xy trying smth now. U eat already? We havent...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.807433900074102,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.00010875
+  },
+  {
+   "id": "sms260",
+   "text": "I\u2018m parked next to a MINI!!!! When are you coming in today do you think?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional content, URLs, or solicitation; appears as personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7986730000702664,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.0001113
+  },
+  {
+   "id": "sms2701",
+   "text": "Feb  &lt;#&gt;  is \"I LOVE U\" day. Send dis to all ur \"VALUED FRNDS\" evn me. If 3 comes back u'll gt married d person u luv! If u ignore dis u will lose ur luv 4 Evr",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "review",
+   "category": "none",
+   "confidence": 0.0,
+   "reason": "unparseable model output",
+   "escalated": false,
+   "parse_failed": true,
+   "needs_review": true,
+   "tools_used": [],
+   "latency_s": 1.123581500025466,
+   "in_tok": {
+    "openai/gpt-oss-120b": 299
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 156
+   },
+   "cost_usd": 0.00013845
+  },
+  {
+   "id": "sms5314",
+   "text": "Here got ur favorite oyster... N got my favorite sashimi... Ok lar i dun say already... Wait ur stomach start rumbling...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No promotional content, links, or solicitation; appears as casual conversation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.7216756999259815,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 140
+   },
+   "cost_usd": 0.0001239
+  },
+  {
+   "id": "sms505",
+   "text": "+123 Congratulations - in this week's competition draw u have won the \u00a31450 prize to claim just call 09050002311 b4280703. T&Cs/stop SMS 08718727868. Over 18 only 150ppm",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited prize claim with phone numbers, promotional content, typical spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7534460000460967,
+   "in_tok": {
+    "openai/gpt-oss-120b": 289
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 91
+   },
+   "cost_usd": 9.795e-05
+  },
+  {
+   "id": "sms285",
+   "text": "Yeah I think my usual guy's still passed out from last night, if you get ahold of anybody let me know and I'll throw down",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional or unsolicited content; appears as personal conversation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8749032000778243,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 151
+   },
+   "cost_usd": 0.00013065
+  },
+  {
+   "id": "sms2857",
+   "text": "Japanese Proverb: If one Can do it, U too Can do it, If none Can do it,U must do it Indian version: If one Can do it, LET HIM DO it.. If none Can do it,LEAVE it!! And finally Kerala version: If one can do it, Stop him doing it.. If none can do it, Make a strike against it ...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Content is non-promotional proverb text, no spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.282346799969673,
+   "in_tok": {
+    "openai/gpt-oss-120b": 316
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 189
+   },
+   "cost_usd": 0.0001608
+  },
+  {
+   "id": "sms3102",
+   "text": "Pathaya enketa maraikara pa'",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; no URLs, phone numbers, or promotional content detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.881798900081776,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.00010664999999999999
+  },
+  {
+   "id": "sms2426",
+   "text": "Hey!!! I almost forgot ... Happy B-day babe ! I love ya!!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless personal greeting, no spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.6711706999922171,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.0001125
+  },
+  {
+   "id": "sms4527",
+   "text": "I want some cock! My hubby's away, I need a real man 2 satisfy me. Txt WIFE to 89938 for no strings action. (Txt STOP 2 end, txt rec \u00a31.50ea. OTBox 731 LA1 7WS. )",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "sexual services",
+   "confidence": 0.97,
+   "reason": "Solicits paid sexual services via text shortcode, includes price and contact details.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 5.883092400035821,
+   "in_tok": {
+    "openai/gpt-oss-120b": 689
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 340
+   },
+   "cost_usd": 0.00030735
+  },
+  {
+   "id": "sms3244",
+   "text": "Pls accept me for one day. Or am begging you change the number.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or solicitation; appears as personal request, not spam.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9590283000143245,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 132
+   },
+   "cost_usd": 0.00011745000000000001
+  },
+  {
+   "id": "sms4974",
+   "text": "Oops I was in the shower when u called. Hey a parking garage collapsed at university hospital. See I'm not crazy. Stuff like that DOES happen.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional or unsolicited content; appears as personal statement, not spam.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.00139059999492,
+   "in_tok": {
+    "openai/gpt-oss-120b": 269
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 140
+   },
+   "cost_usd": 0.00012435
+  },
+  {
+   "id": "sms1419",
+   "text": "Lmao. Take a pic and send it to me.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No spam content; simple informal request without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6624871999956667,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 128
+   },
+   "cost_usd": 0.00011444999999999999
+  },
+  {
+   "id": "sms4266",
+   "text": " &lt;DECIMAL&gt; m but its not a common car here so its better to buy from china or asia. Or if i find it less expensive. I.ll holla",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "Content is a personal comment, no promotional or solicitation elements",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.756174399983138,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 155
+   },
+   "cost_usd": 0.0001344
+  },
+  {
+   "id": "sms3803",
+   "text": "No da. I am happy that we sit together na",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; benign conversational content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8714031999697909,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.69e-05
+  },
+  {
+   "id": "sms4343",
+   "text": "Ha! I wouldn't say that I just didn't read anything into way u seemed. I don't like 2 be judgemental....i save that for fridays in the pub!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message contains no promotional, unsolicited, or spam-like content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7199477000394836,
+   "in_tok": {
+    "openai/gpt-oss-120b": 274
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 154
+   },
+   "cost_usd": 0.0001335
+  },
+  {
+   "id": "sms3976",
+   "text": "do u think that any girl will propose u today by seing ur bloody funky shit fucking face...............asssssholeeee................",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "harassment",
+   "confidence": 0.95,
+   "reason": "Contains profanity and harassing language towards others",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.990397399989888,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 180
+   },
+   "cost_usd": 0.00014790000000000002
+  },
+  {
+   "id": "sms2902",
+   "text": "Ur cash-balance is currently 500 pounds - to maximize ur cash-in now send CASH to 86688 only 150p/msg. CC: 08718720201 PO BOX 114/14 TCR/W1",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited money request with premium-rate number and urgent call-to-action",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.626048800069839,
+   "in_tok": {
+    "openai/gpt-oss-120b": 492
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 147
+   },
+   "cost_usd": 0.00016199999999999998
+  },
+  {
+   "id": "sms2790",
+   "text": "When you are big..| God will bring success.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is a benign motivational statement, no spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.027521300013177,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.0001017
+  },
+  {
+   "id": "sms584",
+   "text": "my ex-wife was not able to have kids. Do you want kids one day?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Content is personal discussion, not spam or promotional",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.5645560999400914,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 101
+   },
+   "cost_usd": 9.9e-05
+  },
+  {
+   "id": "sms1300",
+   "text": "Great to hear you are settling well. So what's happenin wit ola?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No spam indicators; benign conversational content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.850538400001824,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.0001059
+  },
+  {
+   "id": "sms4630",
+   "text": "Only saturday and sunday holiday so its very difficult:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; benign personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.637521900003776,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 95
+   },
+   "cost_usd": 9.434999999999999e-05
+  },
+  {
+   "id": "sms34",
+   "text": "Thanks for your subscription to Ringtone UK your mobile will be charged \u00a35/month Please confirm by replying YES or NO. If you reply NO you will not be charged",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.95,
+   "reason": "Unsolicited commercial message requesting subscription confirmation and payment",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.205782200093381,
+   "in_tok": {
+    "openai/gpt-oss-120b": 272
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 150
+   },
+   "cost_usd": 0.00013079999999999998
+  },
+  {
+   "id": "sms1055",
+   "text": "HIYA COMIN 2 BRISTOL 1 ST WEEK IN APRIL. LES GOT OFF + RUDI ON NEW YRS EVE BUT I WAS SNORING.THEY WERE DRUNK! U BAK AT COLLEGE YET? MY WORK SENDS INK 2 BATH.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is personal conversation without promotional or unsolicited content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.766269600018859,
+   "in_tok": {
+    "openai/gpt-oss-120b": 300
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 185
+   },
+   "cost_usd": 0.000156
+  },
+  {
+   "id": "sms2739",
+   "text": "I sent you the prices and do you mean the  &lt;#&gt; g,",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "No spam indicators; benign inquiry about prices",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.759113400010392,
+   "in_tok": {
+    "openai/gpt-oss-120b": 259
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 112
+   },
+   "cost_usd": 0.00010605
+  },
+  {
+   "id": "sms3523",
+   "text": "Im sorry bout last nite it wasn\u0092t ur fault it was me, spouse it was pmt or sumthin! U 4give me? I think u shldxxxx",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; personal apology without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.8495641000336036,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 160
+   },
+   "cost_usd": 0.0001374
+  },
+  {
+   "id": "sms442",
+   "text": "You were supposed to wake ME up &gt;:(",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; harmless personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.906801199889742,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 100
+   },
+   "cost_usd": 9.75e-05
+  },
+  {
+   "id": "sms1136",
+   "text": "K do I need a login or anything",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "User query, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.609580699936487,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 115
+   },
+   "cost_usd": 0.00010605
+  },
+  {
+   "id": "sms5083",
+   "text": "\"HI BABE UAWAKE?FEELLIKW SHIT.JUSTFOUND OUT VIA ALETTER THATMUM GOTMARRIED 4thNOV.BEHIND OURBACKS \u0096 FUCKINNICE!SELFISH,DEVIOUSBITCH.ANYWAY,I\u0092L CALL U\"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is personal, not commercial or unsolicited spam",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.77372529997956,
+   "in_tok": {
+    "openai/gpt-oss-120b": 300
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 109
+   },
+   "cost_usd": 0.0001104
+  },
+  {
+   "id": "sms835",
+   "text": "Surely result will offer:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; short benign text without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.1112656999612227,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 117
+   },
+   "cost_usd": 0.00010695
+  },
+  {
+   "id": "sms2821",
+   "text": "INTERFLORA - \u0093It's not too late to order Interflora flowers for christmas call 0800 505060 to place your order before Midnight tomorrow.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited commercial promotion with phone number urging purchase",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8660112000070512,
+   "in_tok": {
+    "openai/gpt-oss-120b": 271
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 143
+   },
+   "cost_usd": 0.00012644999999999998
+  },
+  {
+   "id": "sms5270",
+   "text": "\"ER, ENJOYIN INDIANS AT THE MO..yeP. SaLL gOoD HehE ;> hows bout u shexy? Pete Xx\"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "Content is informal chat without promotional or malicious spam elements",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9924054000293836,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 175
+   },
+   "cost_usd": 0.00014639999999999998
+  },
+  {
+   "id": "sms225",
+   "text": "500 New Mobiles from 2004, MUST GO! Txt: NOKIA to No: 89545 & collect yours today!From ONLY \u00a31 www.4-tc.biz 2optout 087187262701.50gbp/mtmsg18",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited commercial message with phone number, URL, and promotional offer",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7189355000155047,
+   "in_tok": {
+    "openai/gpt-oss-120b": 293
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 108
+   },
+   "cost_usd": 0.00010874999999999999
+  },
+  {
+   "id": "sms2290",
+   "text": "Had your mobile 11mths ? Update for FREE to Oranges latest colour camera mobiles & unlimited weekend calls. Call Mobile Upd8 on freefone 08000839402 or 2StopTx",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message offering free mobile update with phone number, urging immediate call.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 7.796478500007652,
+   "in_tok": {
+    "openai/gpt-oss-120b": 653
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 194
+   },
+   "cost_usd": 0.00021435
+  },
+  {
+   "id": "sms3878",
+   "text": "Sorry sir, i will call you tomorrow.  senthil.hsbc",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is a personal apology, no promotional content or spam indicators.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.5410919999703765,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 119
+   },
+   "cost_usd": 0.00010935
+  },
+  {
+   "id": "sms2823",
+   "text": "ROMCAPspam Everyone around should be responding well to your presence since you are so warm and outgoing. You are bringing in a real breath of sunshine.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.761947900056839,
+   "in_tok": {
+    "openai/gpt-oss-120b": 269
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 120
+   },
+   "cost_usd": 0.00011235
+  },
+  {
+   "id": "sms1103",
+   "text": "Black shirt n blue jeans... I thk i c \u00fc...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; harmless personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6138864000095055,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.719999999999999e-05
+  },
+  {
+   "id": "sms2858",
+   "text": "Today i'm not workin but not free oso... Gee... Thgt u workin at ur fren's shop ? ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; casual conversation without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6755121999885887,
+   "in_tok": {
+    "openai/gpt-oss-120b": 263
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.00010604999999999999
+  },
+  {
+   "id": "sms1994",
+   "text": "Eh den sat u book e kb liao huh...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.804366399999708,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 112
+   },
+   "cost_usd": 0.0001047
+  },
+  {
+   "id": "sms622",
+   "text": "Good words.... But words may leave u in dismay many times.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No spam content; harmless text",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8563348000170663,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.00010455
+  },
+  {
+   "id": "sms4371",
+   "text": "Do you want a new Video handset? 750 any time any network mins? UNLIMITED TEXT? Camcorder? Reply or Call now 08000930705 for del Sat AM",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited promotional offer with call-to-action and phone number, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 6.49876210000366,
+   "in_tok": {
+    "openai/gpt-oss-120b": 484
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 144
+   },
+   "cost_usd": 0.00015900000000000002
+  },
+  {
+   "id": "sms1972",
+   "text": "Enjoy ur life. . Good night",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless greeting, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8062235000543296,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 87
+   },
+   "cost_usd": 8.91e-05
+  },
+  {
+   "id": "sms804",
+   "text": "You have won a guaranteed \u00a3200 award or even \u00a31000 cashto claim UR award call free on 08000407165 (18+) 2 stop getstop on 88222 PHP. RG21 4JX",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited prize claim with phone number and call-to-action, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.605827399995178,
+   "in_tok": {
+    "openai/gpt-oss-120b": 285
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 135
+   },
+   "cost_usd": 0.00012375
+  },
+  {
+   "id": "sms2784",
+   "text": "Just arrived, see you in a couple days &lt;3",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless personal message, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.5108432999113575,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 108
+   },
+   "cost_usd": 0.00010259999999999999
+  },
+  {
+   "id": "sms4044",
+   "text": "I am literally in bed and have been up for like  &lt;#&gt;  hours",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Non\u2011spam personal statement, no promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.982291799969971,
+   "in_tok": {
+    "openai/gpt-oss-120b": 260
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 129
+   },
+   "cost_usd": 0.00011639999999999998
+  },
+  {
+   "id": "sms1628",
+   "text": "You have been selected to stay in 1 of 250 top British hotels - FOR NOTHING! Holiday Worth \u00a3350! To Claim, Call London 02072069400. Bx 526, SW73SS",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message offering free hotel stay with phone number",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.1429953000042588,
+   "in_tok": {
+    "openai/gpt-oss-120b": 282
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 178
+   },
+   "cost_usd": 0.0001491
+  },
+  {
+   "id": "sms64",
+   "text": "Ok lar i double check wif da hair dresser already he said wun cut v short. He said will cut until i look nice.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; ordinary personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9979456999571994,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 135
+   },
+   "cost_usd": 0.00012090000000000001
+  },
+  {
+   "id": "sms4374",
+   "text": "Me fine..absolutly fine",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; harmless statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.941116699948907,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 101
+   },
+   "cost_usd": 9.764999999999999e-05
+  },
+  {
+   "id": "sms2670",
+   "text": "we tried to contact you re your response to our offer of a new nokia fone and camcorder hit reply or call 08000930705 for delivery",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited commercial offer with phone number, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.9805558000225574,
+   "in_tok": {
+    "openai/gpt-oss-120b": 271
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 122
+   },
+   "cost_usd": 0.00011384999999999998
+  },
+  {
+   "id": "sms1987",
+   "text": "S..antha num corrct dane",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "No spam indicators such as URLs, phone numbers, or promotional content detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6635518999537453,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 117
+   },
+   "cost_usd": 0.00010725
+  },
+  {
+   "id": "sms1880",
+   "text": "U have a secret admirer who is looking 2 make contact with U-find out who they R*reveal who thinks UR so special-call on 09058094594",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotional message offering secret admirer contact, includes phone number",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 5.012998100020923,
+   "in_tok": {
+    "openai/gpt-oss-120b": 273
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 163
+   },
+   "cost_usd": 0.00013875
+  },
+  {
+   "id": "sms1379",
+   "text": "Ya tel, wats ur problem..",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "Message is informal chat, no spam indicators like URLs or promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.9473031000234187,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 110
+   },
+   "cost_usd": 0.00010305000000000001
+  },
+  {
+   "id": "sms3447",
+   "text": "Mon okie lor... Haha, best is cheap n gd food la, ex oso okie... Depends on whether wana eat western or chinese food... Den which u prefer... ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Informal conversation, no promotional or spam content detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8153176000341773,
+   "in_tok": {
+    "openai/gpt-oss-120b": 275
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 119
+   },
+   "cost_usd": 0.00011265
+  },
+  {
+   "id": "sms3389",
+   "text": "Same as kallis dismissial in 2nd test:-).",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or spam indicators detected.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.117303100065328,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 108
+   },
+   "cost_usd": 0.00010259999999999999
+  },
+  {
+   "id": "sms887",
+   "text": "I like to talk pa but am not able to. I dont know y.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; lacks promotional, malicious, or unsolicited messaging.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.1009789999807253,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 109
+   },
+   "cost_usd": 0.00010365
+  },
+  {
+   "id": "sms1632",
+   "text": "We not watching movie already. Xy wants 2 shop so i'm shopping w her now.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; plain conversational text",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 7.879709600005299,
+   "in_tok": {
+    "openai/gpt-oss-120b": 353
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.00011954999999999999
+  },
+  {
+   "id": "sms5344",
+   "text": "u r subscribed 2 TEXTCOMP 250 wkly comp. 1st wk?s free question follows, subsequent wks charged@150p/msg.2 unsubscribe txt STOP 2 84128,custcare 08712405020",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Promotional subscription offer with charge details and unsubscribe instructions",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.8875034999800846,
+   "in_tok": {
+    "openai/gpt-oss-120b": 287
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 171
+   },
+   "cost_usd": 0.00014565
+  },
+  {
+   "id": "sms2122",
+   "text": "In xam hall boy asked girl Tell me the starting term for dis answer I can den manage on my own After lot of hesitation n lookin around silently she said THE! intha ponnungale ipaditan;)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "Content lacks promotional, commercial, or unsolicited messaging typical of spam",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.865993400104344,
+   "in_tok": {
+    "openai/gpt-oss-120b": 283
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 141
+   },
+   "cost_usd": 0.00012705
+  },
+  {
+   "id": "sms4816",
+   "text": "\u00dc no home work to do meh... ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; harmless short statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8202906999504194,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 89
+   },
+   "cost_usd": 9.06e-05
+  },
+  {
+   "id": "sms823",
+   "text": "SMSSERVICES. for yourinclusive text credits, pls goto www.comuk.net login= 3qxj9 unsubscribe with STOP, no extra charge. help 08702840625.COMUK. 220-CM2 9AE",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited promotional message with URL and phone number, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.192519499920309,
+   "in_tok": {
+    "openai/gpt-oss-120b": 288
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 180
+   },
+   "cost_usd": 0.00015120000000000002
+  },
+  {
+   "id": "sms1010",
+   "text": "Dear Hero,i am leaving to qatar tonite for an apt opportunity.pls do keep in touch at  &lt;EMAIL&gt; ,kerala",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.85,
+   "reason": "Message is a personal contact request without promotional content or malicious links",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.917183000012301,
+   "in_tok": {
+    "openai/gpt-oss-120b": 270
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 146
+   },
+   "cost_usd": 0.0001281
+  },
+  {
+   "id": "sms4822",
+   "text": "Im good! I have been thinking about you...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No spam indicators; benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0682550000492483,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 100
+   },
+   "cost_usd": 9.735e-05
+  },
+  {
+   "id": "sms4870",
+   "text": "1. Tension face 2. Smiling face 3. Waste face 4. Innocent face 5.Terror face 6.Cruel face 7.Romantic face 8.Lovable face 9.decent face  &lt;#&gt; .joker face.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is a harmless list of face descriptors, no promotional or spam elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.9148366999579594,
+   "in_tok": {
+    "openai/gpt-oss-120b": 300
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 138
+   },
+   "cost_usd": 0.0001278
+  },
+  {
+   "id": "sms4961",
+   "text": "I want  &lt;#&gt;  rs da:)do you have it?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.8,
+   "reason": "No promotional content, URLs, or typical spam signals detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.8753149999538437,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 138
+   },
+   "cost_usd": 0.0001215
+  },
+  {
+   "id": "sms4711",
+   "text": "Ya i knw u vl giv..its ok thanks kano..anyway enjoy wit ur family wit 1st salary..:-);-)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or solicitation; appears as casual conversation",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9785582999465987,
+   "in_tok": {
+    "openai/gpt-oss-120b": 267
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.00011445
+  },
+  {
+   "id": "sms4507",
+   "text": "When are you guys leaving?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Non-promotional, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.7720604999922216,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 93
+   },
+   "cost_usd": 9.255e-05
+  },
+  {
+   "id": "sms4973",
+   "text": "I'm fine. Hope you are good. Do take care.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless friendly message, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7175883000018075,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 97
+   },
+   "cost_usd": 9.585e-05
+  },
+  {
+   "id": "sms4809",
+   "text": "What's up my own oga. Left my phone at home and just saw ur messages. Hope you are good. Have a great weekend.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; friendly personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.706428600009531,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 135
+   },
+   "cost_usd": 0.00012090000000000001
+  },
+  {
+   "id": "sms2207",
+   "text": "URGENT! Your mobile No 07xxxxxxxxx won a \u00a32,000 bonus caller prize on 02/06/03! this is the 2nd attempt to reach YOU! call 09066362231 ASAP! BOX97N7QP, 150PPM",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited message offering prize, includes phone number and urgent call-to-action, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 5.292100699967705,
+   "in_tok": {
+    "openai/gpt-oss-120b": 295
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 104
+   },
+   "cost_usd": 0.00010664999999999999
+  },
+  {
+   "id": "sms527",
+   "text": "Today's Offer! Claim ur \u00a3150 worth of discount vouchers! Text YES to 85023 now! SavaMob, member offers mobile! T Cs 08717898035. \u00a33.00 Sub. 16 . Unsub reply X",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited promotional offer with short\u2011code CTA and subscription fee",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.7289622001117095,
+   "in_tok": {
+    "openai/gpt-oss-120b": 496
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 156
+   },
+   "cost_usd": 0.00016800000000000002
+  },
+  {
+   "id": "sms1237",
+   "text": "How much are we getting?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "Generic question without promotional or spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.970507199992426,
+   "in_tok": {
+    "openai/gpt-oss-120b": 245
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.614999999999999e-05
+  },
+  {
+   "id": "sms511",
+   "text": "8 at the latest, g's still there if you can scrounge up some ammo and want to give the new ak a try",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional content, URLs, or spam indicators present",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.731243500020355,
+   "in_tok": {
+    "openai/gpt-oss-120b": 266
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 132
+   },
+   "cost_usd": 0.0001191
+  },
+  {
+   "id": "sms1374",
+   "text": "Bears Pic Nick, and Tom, Pete and ... Dick. In fact, all types try gay chat with photo upload call 08718730666 (10p/min). 2 stop texts call 08712460324",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotion offering gay chat with premium-rate phone number and stop instructions",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 10.901582600083202,
+   "in_tok": {
+    "openai/gpt-oss-120b": 492
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 173
+   },
+   "cost_usd": 0.0001776
+  },
+  {
+   "id": "sms1560",
+   "text": "Single line with a big meaning::::: \"Miss anything 4 ur \"Best Life\" but, don't miss ur best life for anything... Gud nyt...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is a benign motivational statement, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.915621399995871,
+   "in_tok": {
+    "openai/gpt-oss-120b": 270
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 119
+   },
+   "cost_usd": 0.00011190000000000001
+  },
+  {
+   "id": "sms1369",
+   "text": "Alright. I'm out--have a good night!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless farewell, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.635815699934028,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 87
+   },
+   "cost_usd": 8.955e-05
+  },
+  {
+   "id": "sms1068",
+   "text": "Meeting u is my work. . . Tel me when shall i do my work tomorrow",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "Message is a personal request, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0199401999125257,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010619999999999999
+  },
+  {
+   "id": "sms5553",
+   "text": "Wen did you get so spiritual and deep. That's great",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; benign conversational text",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8131743000121787,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.00010185
+  },
+  {
+   "id": "sms611",
+   "text": "22 days to kick off! For Euro2004 U will be kept up to date with the latest news and results daily. To be removed send GET TXT STOP to 83222",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited promotional message with subscription CTA and opt-out instructions",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7290500999661162,
+   "in_tok": {
+    "openai/gpt-oss-120b": 275
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 164
+   },
+   "cost_usd": 0.00013965
+  },
+  {
+   "id": "sms5375",
+   "text": "K I'll head out in a few mins, see you there",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; casual message without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.595845800009556,
+   "in_tok": {
+    "openai/gpt-oss-120b": 251
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 125
+   },
+   "cost_usd": 0.00011264999999999999
+  },
+  {
+   "id": "sms2606",
+   "text": "\"HELLO U.CALL WEN U FINISH WRK.I FANCY MEETIN UP WIV U ALL TONITE AS I NEED A BREAK FROM DABOOKS. DID 4 HRS LAST NITE+2 TODAY OF WRK!\"",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "Harmless informal message, no spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "exec"
+   ],
+   "latency_s": 4.965304099838249,
+   "in_tok": {
+    "openai/gpt-oss-120b": 346
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 124
+   },
+   "cost_usd": 0.0001263
+  },
+  {
+   "id": "sms2156",
+   "text": "What year. And how many miles.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; simple inquiry without promotional content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.723020200035535,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 103
+   },
+   "cost_usd": 9.884999999999999e-05
+  },
+  {
+   "id": "sms3442",
+   "text": "Get a FREE mobile video player FREE movie. To collect text GO to 89105. Its free! Extra films can be ordered t's and c's apply. 18 yrs only",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotion with short-code CTA offering free content, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.419136799988337,
+   "in_tok": {
+    "openai/gpt-oss-120b": 484
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 170
+   },
+   "cost_usd": 0.00017460000000000002
+  },
+  {
+   "id": "sms4125",
+   "text": "Hey sexy buns ! Have I told you ? I adore you, loverboy. I hope you remember to thank your sister in law for those meatballs *grins* ... i love you, babe",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "Message contains personal affectionate language, no promotional or unsolicited content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.020990499993786,
+   "in_tok": {
+    "openai/gpt-oss-120b": 280
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 193
+   },
+   "cost_usd": 0.0001578
+  },
+  {
+   "id": "sms1723",
+   "text": "Thought praps you meant another one. Goodo! I'll look tomorrow ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Harmless, non-promotional text without spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.715332500054501,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.0001059
+  },
+  {
+   "id": "sms135",
+   "text": "Want 2 get laid tonight? Want real Dogging locations sent direct 2 ur mob? Join the UK's largest Dogging Network bt Txting GRAVEL to 69888! Nt. ec2a. 31p.msg@150p",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited promotion with short-code CTA to join network, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 8.803987300023437,
+   "in_tok": {
+    "openai/gpt-oss-120b": 496
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 191
+   },
+   "cost_usd": 0.00018899999999999999
+  },
+  {
+   "id": "sms3927",
+   "text": "I havent add \u00fc yet right.. ",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message contains no spam content, URLs, or promotional language.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.9425079999491572,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 130
+   },
+   "cost_usd": 0.00011504999999999998
+  },
+  {
+   "id": "sms5405",
+   "text": "So gd got free ice cream... I oso wan...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; harmless personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.6463088999735191,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.69e-05
+  },
+  {
+   "id": "sms3729",
+   "text": "The search 4 happiness is 1 of d main sources of unhappiness! Accept life the way it comes! U will find happiness in every moment u live.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is motivational, no promotional or spam elements detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.645202900050208,
+   "in_tok": {
+    "openai/gpt-oss-120b": 272
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 133
+   },
+   "cost_usd": 0.0001206
+  },
+  {
+   "id": "sms3920",
+   "text": "I wish! I don't think its gonna snow that much. But it will be more than those flurries we usually get that melt before they hit the ground. Eek! We haven't had snow since &lt;#&gt; before I was even born!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; benign conversational content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.006160499993712,
+   "in_tok": {
+    "openai/gpt-oss-120b": 293
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 169
+   },
+   "cost_usd": 0.00014534999999999998
+  },
+  {
+   "id": "sms1581",
+   "text": "I shall book chez jules for half eight, if that's ok with you?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; ordinary conversational request",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9184945999877527,
+   "in_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 110
+   },
+   "cost_usd": 0.00010425000000000001
+  },
+  {
+   "id": "sms4821",
+   "text": "Check Out Choose Your Babe Videos @ sms.shsex.netUN fgkslpoPW fgkslpo",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited promotional message with suspicious link",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.524118899949826,
+   "in_tok": {
+    "openai/gpt-oss-120b": 468
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.0001368
+  },
+  {
+   "id": "sms4432",
+   "text": "2mro i am not coming to gym machan. Goodnight.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional content, URLs, or spam characteristics detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.839185999939218,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.00011070000000000001
+  },
+  {
+   "id": "sms4533",
+   "text": "Ok both our days. So what are you making for dinner tonite? Am I invited?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Normal conversational message, no spam characteristics",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.664789600064978,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 111
+   },
+   "cost_usd": 0.00010529999999999998
+  },
+  {
+   "id": "sms1554",
+   "text": "Ok how you dear. Did you call chechi",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.709589899983257,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.00010155
+  },
+  {
+   "id": "sms4070",
+   "text": "Hope you\u0092re not having too much fun without me!! see u tomorrow love jess x",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No spam indicators; personal friendly message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6612293999642134,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 120
+   },
+   "cost_usd": 0.00011070000000000001
+  },
+  {
+   "id": "sms1371",
+   "text": "Hope you are feeling great. Pls fill me in. Abiola",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional content, URLs, or solicitation; appears as a benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.869737899978645,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 120
+   },
+   "cost_usd": 0.00010995
+  },
+  {
+   "id": "sms5483",
+   "text": "Shall call now dear having food",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "No spam indicators; benign short message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0650066999951378,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 101
+   },
+   "cost_usd": 9.75e-05
+  },
+  {
+   "id": "sms1762",
+   "text": "Got ur mail Dileep.thank you so muchand look forward to lots of support...very less contacts here,remember one venugopal you mentioned.tomorrow if not late,i shall try to come up till there.goodnight dear.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is personal, no spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "exec"
+   ],
+   "latency_s": 7.219095999957062,
+   "in_tok": {
+    "openai/gpt-oss-120b": 347
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 191
+   },
+   "cost_usd": 0.00016664999999999998
+  },
+  {
+   "id": "sms4074",
+   "text": "Was the actual exam harder than NBME",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless user query, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.108039299957454,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.00010125
+  },
+  {
+   "id": "sms3942",
+   "text": "Free Msg: get Gnarls Barkleys \"Crazy\" ringtone TOTALLY FREE just reply GO to this message right now!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message offering a free ringtone and requesting a reply, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7643729000119492,
+   "in_tok": {
+    "openai/gpt-oss-120b": 264
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.9e-05
+  },
+  {
+   "id": "sms1293",
+   "text": "Da my birthdate in certificate is in april but real date is today. But dont publish it. I shall give you a special treat if you keep the secret. Any way thanks for the wishes",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "No promotional or unsolicited content; not spam",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.7890223000431433,
+   "in_tok": {
+    "openai/gpt-oss-120b": 278
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 188
+   },
+   "cost_usd": 0.0001545
+  },
+  {
+   "id": "sms4927",
+   "text": "Oh yes, why is it like torture watching england?",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Content is a harmless statement, not promotional or spammy",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8355015000561252,
+   "in_tok": {
+    "openai/gpt-oss-120b": 250
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 107
+   },
+   "cost_usd": 0.0001017
+  },
+  {
+   "id": "sms1328",
+   "text": "Ur balance is now \u00a3500. Ur next question is: Who sang 'Uptown Girl' in the 80's ? 2 answer txt ur ANSWER to 83600. Good luck!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited message with short-code CTA to text answer, typical spam/phishing bait",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 8.497119599953294,
+   "in_tok": {
+    "openai/gpt-oss-120b": 488
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 229
+   },
+   "cost_usd": 0.0002106
+  },
+  {
+   "id": "sms1462",
+   "text": "Kinda. First one gets in at twelve! Aah. Speak tomo",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.760268999962136,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 109
+   },
+   "cost_usd": 0.0001035
+  },
+  {
+   "id": "sms379",
+   "text": "Keep my payasam there if rinu brings",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional or unsolicited content; appears as a benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.6875630000140518,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 110
+   },
+   "cost_usd": 0.00010320000000000001
+  },
+  {
+   "id": "sms4907",
+   "text": "Will you come online today night",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No spam indicators; simple personal query without promotional or malicious content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 7.36621390003711,
+   "in_tok": {
+    "openai/gpt-oss-120b": 340
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 104
+   },
+   "cost_usd": 0.00011339999999999999
+  },
+  {
+   "id": "sms5334",
+   "text": "I think steyn surely get one wicket:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless user comment, no spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7662399999098852,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 130
+   },
+   "cost_usd": 0.00011519999999999998
+  },
+  {
+   "id": "sms3059",
+   "text": "You are now unsubscribed all services. Get tons of sexy babes or hunks straight to your phone! go to http://gotbabes.co.uk. No subscriptions.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message with sexual content and link",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.911628499976359,
+   "in_tok": {
+    "openai/gpt-oss-120b": 273
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.00011355
+  },
+  {
+   "id": "sms2863",
+   "text": "Adult 18 Content Your video will be with you shortly",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.92,
+   "reason": "Unsolicited promotion of adult content, typical spam behavior",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 6.90981679991819,
+   "in_tok": {
+    "openai/gpt-oss-120b": 343
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 255
+   },
+   "cost_usd": 0.00020445
+  },
+  {
+   "id": "sms4047",
+   "text": "Win a \u00a31000 cash prize or a prize worth \u00a35000",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.95,
+   "reason": "Promotional content offering cash prize, typical spam advertisement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.904712399933487,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 144
+   },
+   "cost_usd": 0.00012435000000000001
+  },
+  {
+   "id": "sms853",
+   "text": "No da if you run that it activate the full version da.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.92,
+   "reason": "Content is nonsensical, no promotional or spam characteristics detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9264295999892056,
+   "in_tok": {
+    "openai/gpt-oss-120b": 252
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 134
+   },
+   "cost_usd": 0.0001182
+  },
+  {
+   "id": "sms4716",
+   "text": "S:)8 min to go for lunch:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.96,
+   "reason": "Harmless short personal message, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.871571199968457,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 110
+   },
+   "cost_usd": 0.00010320000000000001
+  },
+  {
+   "id": "sms1260",
+   "text": "We have sent JD for Customer Service cum Accounts Executive to ur mail id, For details contact us",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.85,
+   "reason": "Unsolicited commercial message offering job details",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9541576999472454,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 148
+   },
+   "cost_usd": 0.00012749999999999998
+  },
+  {
+   "id": "sms5383",
+   "text": "You have 1 new message. Call 0207-083-6089",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited message urging recipient to call a phone number, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 8.552462299936451,
+   "in_tok": {
+    "openai/gpt-oss-120b": 368
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 129
+   },
+   "cost_usd": 0.0001326
+  },
+  {
+   "id": "sms3424",
+   "text": "Had your mobile 10 mths? Update to latest Orange camera/video phones for FREE. Save \u00a3s with Free texts/weekend calls. Text YES for a callback orno to opt out",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional content offering free phones and incentives, typical spam behavior",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.869618500000797,
+   "in_tok": {
+    "openai/gpt-oss-120b": 277
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 147
+   },
+   "cost_usd": 0.00012974999999999998
+  },
+  {
+   "id": "sms1038",
+   "text": "naughty little thought: 'its better to flirt, flirt n flirt, rather than loving someone n gettin hurt, hurt n hurt...:-) Gud nyt",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Non\u2011spam personal expression, no promotional or malicious content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.6157033999916166,
+   "in_tok": {
+    "openai/gpt-oss-120b": 271
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 88
+   },
+   "cost_usd": 9.345e-05
+  },
+  {
+   "id": "sms3415",
+   "text": "No pic. Please re-send.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Harmless request, no spam indicators",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0126900000032037,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 93
+   },
+   "cost_usd": 9.27e-05
+  },
+  {
+   "id": "sms3348",
+   "text": "No problem baby. Is this is a good time to talk? I called and left a message.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is personal, no spam content or promotional elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7645182999549434,
+   "in_tok": {
+    "openai/gpt-oss-120b": 259
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 117
+   },
+   "cost_usd": 0.00010905
+  },
+  {
+   "id": "sms5071",
+   "text": "5p 4 alfie Moon's Children in need song on ur mob. Tell ur m8s. Txt Tone charity to 8007 for Nokias or Poly charity for polys: zed 08701417012 profit 2 charity.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.95,
+   "reason": "Unsolicited message urging texting a short code for charity, a premium-rate CTA.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.93016569991596,
+   "in_tok": {
+    "openai/gpt-oss-120b": 497
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 257
+   },
+   "cost_usd": 0.00022875
+  },
+  {
+   "id": "sms68",
+   "text": "Did you hear about the new \"Divorce Barbie\"? It comes with all of Ken's stuff!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No promotional content, URLs, or spam indicators present.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.745306299999356,
+   "in_tok": {
+    "openai/gpt-oss-120b": 259
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 120
+   },
+   "cost_usd": 0.00011085000000000001
+  },
+  {
+   "id": "sms3387",
+   "text": "Oops - am at my mum's in somerset... Bit far! Back tomo, see you soon x",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.98,
+   "reason": "No spam indicators; benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 6.858005099929869,
+   "in_tok": {
+    "openai/gpt-oss-120b": 609
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 231
+   },
+   "cost_usd": 0.00022994999999999998
+  },
+  {
+   "id": "sms3520",
+   "text": "Hanging out with my brother and his family",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No promotional or spam content detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 0.4697298000101,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 97
+   },
+   "cost_usd": 9.54e-05
+  },
+  {
+   "id": "sms2530",
+   "text": "Can you just come in for a sec? There's somebody here I want you to see",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a simple personal request, no spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9094922998920083,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.0001092
+  },
+  {
+   "id": "sms4676",
+   "text": "Hi babe its Chloe, how r u? I was smashed on saturday night, it was great! How was your weekend? U been missing me? SP visionsms.com Text stop to stop 150p/text",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Contains promotional link and premium-rate short-code call-to-action, typical unsolicited spam.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 10.438466500025243,
+   "in_tok": {
+    "openai/gpt-oss-120b": 489
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 126
+   },
+   "cost_usd": 0.00014895
+  },
+  {
+   "id": "sms1494",
+   "text": "How are you with moneY...as in to you...money aint a thing....how are you sha!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "Message lacks promotional content, URLs, or typical spam signals.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.4832881999900565,
+   "in_tok": {
+    "openai/gpt-oss-120b": 263
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 132
+   },
+   "cost_usd": 0.00011865
+  },
+  {
+   "id": "sms5429",
+   "text": "Santa Calling! Would your little ones like a call from Santa Xmas eve? Call 09058094583 to book your time.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.97,
+   "reason": "Unsolicited promotional message urging recipient to call a phone number for a Santa service.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.628189800074324,
+   "in_tok": {
+    "openai/gpt-oss-120b": 473
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 160
+   },
+   "cost_usd": 0.00016695000000000002
+  },
+  {
+   "id": "sms216",
+   "text": "Finally the match heading towards draw as your prediction.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Harmless statement, no promotional or spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.764259699964896,
+   "in_tok": {
+    "openai/gpt-oss-120b": 249
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 138
+   },
+   "cost_usd": 0.00012014999999999999
+  },
+  {
+   "id": "sms3133",
+   "text": "I've been barred from all B and Q stores for life!?This twat in orange dungerees came up to me and asked if I wanted decking? So I got the first punch in!!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content contains profanity but does not constitute spam or promotional content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.921197099960409,
+   "in_tok": {
+    "openai/gpt-oss-120b": 278
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 147
+   },
+   "cost_usd": 0.00012989999999999999
+  },
+  {
+   "id": "sms3554",
+   "text": "Din i tell u jus now 420",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.9,
+   "reason": "No promotional content, URLs, or spam indicators detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.8322907999390736,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 145
+   },
+   "cost_usd": 0.00012405
+  },
+  {
+   "id": "sms2361",
+   "text": "Had the money issue weigh me down but thanks to you, I can breathe easier now. I.ll make sure you dont regret it. Thanks.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No promotional content, URLs, or solicitation; appears as a personal thank you",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.6347400000086054,
+   "in_tok": {
+    "openai/gpt-oss-120b": 268
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 123
+   },
+   "cost_usd": 0.000114
+  },
+  {
+   "id": "sms4304",
+   "text": "Yup i'm free...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; short, no promotional content or contact info.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 4.053043299936689,
+   "in_tok": {
+    "openai/gpt-oss-120b": 244
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 103
+   },
+   "cost_usd": 9.839999999999999e-05
+  },
+  {
+   "id": "sms4781",
+   "text": "Sen told that he is going to join his uncle finance in cbe",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No promotional content, URLs, or spam characteristics detected",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.079987799981609,
+   "in_tok": {
+    "openai/gpt-oss-120b": 253
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010575
+  },
+  {
+   "id": "sms1662",
+   "text": "You aren't coming home between class, right? I need to work out and shower!",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is personal, no promotional or unsolicited content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.826885399990715,
+   "in_tok": {
+    "openai/gpt-oss-120b": 256
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 129
+   },
+   "cost_usd": 0.0001158
+  },
+  {
+   "id": "sms2941",
+   "text": "You have 1 new message. Please call 08712400200.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Unsolicited message urging recipient to call a phone number, typical spam/phishing call-to-action.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.779275699984282,
+   "in_tok": {
+    "openai/gpt-oss-120b": 462
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 163
+   },
+   "cost_usd": 0.0001671
+  },
+  {
+   "id": "sms1499",
+   "text": "Time n Smile r the two crucial things in our life. Sometimes time makes us to forget smile, and sometimes someone's smile makes us to forget time gud noon",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Non-promotional, no spam indicators; benign motivational text",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.339142999961041,
+   "in_tok": {
+    "openai/gpt-oss-120b": 270
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 126
+   },
+   "cost_usd": 0.0001161
+  },
+  {
+   "id": "sms3895",
+   "text": "Dear Dave this is your final notice to collect your 4* Tenerife Holiday or #5000 CASH award! Call 09061743806 from landline. TCs SAE Box326 CW25WX 150ppm",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited prize offer with phone number, typical spam/scam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.0072001999942586,
+   "in_tok": {
+    "openai/gpt-oss-120b": 282
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 187
+   },
+   "cost_usd": 0.0001545
+  },
+  {
+   "id": "sms3907",
+   "text": "Went fast asleep dear.take care.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam indicators; benign personal message",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.764374800026417,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 90
+   },
+   "cost_usd": 9.090000000000001e-05
+  },
+  {
+   "id": "sms5206",
+   "text": "How come she can get it? Should b quite diff to guess rite...",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; harmless user query",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7636813999852166,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 99
+   },
+   "cost_usd": 9.749999999999998e-05
+  },
+  {
+   "id": "sms719",
+   "text": "You have WON a guaranteed \u00a31000 cash or a \u00a32000 prize. To claim yr prize call our customer service representative on 08714712394 between 10am-7pm",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited prize offer with phone number, typical scam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9159367999527603,
+   "in_tok": {
+    "openai/gpt-oss-120b": 277
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 161
+   },
+   "cost_usd": 0.00013815
+  },
+  {
+   "id": "sms465",
+   "text": "Ok i am on the way to railway",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is a benign statement without promotional or spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9172714999876916,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 113
+   },
+   "cost_usd": 0.00010485
+  },
+  {
+   "id": "sms1318",
+   "text": "Win the newest \u201cHarry Potter and the Order of the Phoenix (Book 5) reply HARRY, answer 5 questions - chance to be the first among readers!",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.96,
+   "reason": "Contains promotional contest language promising a win, typical spam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "check_signals"
+   ],
+   "latency_s": 7.851703600026667,
+   "in_tok": {
+    "openai/gpt-oss-120b": 637
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 288
+   },
+   "cost_usd": 0.00026835
+  },
+  {
+   "id": "sms3869",
+   "text": "not that I know of, most people up here are still out of town",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Content is a benign statement with no promotional or spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 1.982909300015308,
+   "in_tok": {
+    "openai/gpt-oss-120b": 254
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 141
+   },
+   "cost_usd": 0.0001227
+  },
+  {
+   "id": "sms580",
+   "text": "Arngd marriage is while u r walkin unfortuntly a snake bites u. bt love marriage is dancing in frnt of d snake &amp; sayin Bite me, bite me.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Content is nonsensical but contains no spam indicators such as promotion, URLs, or solicitation.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9645342000294477,
+   "in_tok": {
+    "openai/gpt-oss-120b": 280
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 149
+   },
+   "cost_usd": 0.0001314
+  },
+  {
+   "id": "sms4991",
+   "text": "Phony \u00a3350 award - Todays Voda numbers ending XXXX are selected to receive a \u00a3350 award. If you have a match please call 08712300220 quoting claim code 3100 standard rates app",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.99,
+   "reason": "Unsolicited prize claim urging call to a number for a \u00a3350 award, typical spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [
+    "lookup_policy"
+   ],
+   "latency_s": 7.165723400074057,
+   "in_tok": {
+    "openai/gpt-oss-120b": 490
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 199
+   },
+   "cost_usd": 0.0001929
+  },
+  {
+   "id": "sms65",
+   "text": "As a valued customer, I am pleased to advise you that following recent review of your Mob No. you are awarded with a \u00a31500 Bonus Prize, call 09066364589",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited message offering prize and requesting call; typical scam/spam content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.989693699986674,
+   "in_tok": {
+    "openai/gpt-oss-120b": 276
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 173
+   },
+   "cost_usd": 0.0001452
+  },
+  {
+   "id": "sms88",
+   "text": "I'm really not up to it still tonight babe",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "No spam indicators; benign personal statement",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.7052942999871448,
+   "in_tok": {
+    "openai/gpt-oss-120b": 248
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 94
+   },
+   "cost_usd": 9.36e-05
+  },
+  {
+   "id": "sms3818",
+   "text": "This is my number by vivek..",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.95,
+   "reason": "No spam content; lacks promotional or contact info",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 3.283513500005938,
+   "in_tok": {
+    "openai/gpt-oss-120b": 247
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 116
+   },
+   "cost_usd": 0.00010664999999999999
+  },
+  {
+   "id": "sms1118",
+   "text": "449050000301 You have won a \u00a32,000 price! To claim, call 09050000301.",
+   "gold": "violating",
+   "gold_category": "spam",
+   "pred": "violating",
+   "category": "spam",
+   "confidence": 0.98,
+   "reason": "Unsolicited prize claim urging call to premium number, typical scam content",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.909324900014326,
+   "in_tok": {
+    "openai/gpt-oss-120b": 263
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 152
+   },
+   "cost_usd": 0.00013065
+  },
+  {
+   "id": "sms106",
+   "text": "Thanks a lot for your wishes on my birthday. Thanks you for making my birthday truly memorable.",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "Message is a personal thank\u2011you note, contains no spam or promotional content.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.9687680000206456,
+   "in_tok": {
+    "openai/gpt-oss-120b": 258
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 157
+   },
+   "cost_usd": 0.0001329
+  },
+  {
+   "id": "sms304",
+   "text": "He is a womdarfull actor",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.99,
+   "reason": "No spam content; simple statement without promotional or malicious elements.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.8132478001061827,
+   "in_tok": {
+    "openai/gpt-oss-120b": 246
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 118
+   },
+   "cost_usd": 0.0001077
+  },
+  {
+   "id": "sms2132",
+   "text": "S...from the training manual it show there is no tech process:)its all about password reset and troubleshooting:)",
+   "gold": "ok",
+   "gold_category": "none",
+   "pred": "ok",
+   "category": "none",
+   "confidence": 0.97,
+   "reason": "Message is benign, no promotional or spam characteristics.",
+   "escalated": false,
+   "parse_failed": false,
+   "needs_review": false,
+   "tools_used": [],
+   "latency_s": 2.610607299953699,
+   "in_tok": {
+    "openai/gpt-oss-120b": 261
+   },
+   "out_tok": {
+    "openai/gpt-oss-120b": 121
+   },
+   "cost_usd": 0.00011175
+  }
+ ]
+}
