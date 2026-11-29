@@ -234,3 +234,29 @@ def test_sweep_matches_live_escalation(tmp_path):
     rates = [x["escalation_rate"] for x in sw["sweep"]]
     assert rates == sorted(rates) and rates[-1] == 1.0          # escalation rate is monotone in the threshold
     assert "Calibration" in (tmp_path / "t_sweep.md").read_text()
+
+
+# ---- native tool-call rejection (gpt-oss on Groq) -----------------------------------------------------------------
+
+def _native_call_body(name="functions.lookup_policy", args="{}"):
+    return {"error": {"message": "Tool choice is none, but model called a tool", "type": "invalid_request_error",
+                      "code": "tool_use_failed", "failed_generation": json.dumps({"name": name, "arguments": json.loads(args)})}}
+
+
+def test_openai_compat_maps_native_tool_call_rejection(monkeypatch):
+    monkeypatch.setenv("MODAGENT_API_KEY", "x")
+    p = providers.OpenAICompatProvider()
+    p.client = _client(lambda req: httpx.Response(400, json=_native_call_body()))
+    r = p.complete("sys", [{"role": "user", "content": "TEXT:\nhi"}], "m")
+    assert json.loads(r.text) == {"action": "tool", "tool": "lookup_policy", "args": {}}
+
+
+def test_openai_compat_other_400_still_raises(monkeypatch):
+    monkeypatch.setenv("MODAGENT_API_KEY", "x")
+    p = providers.OpenAICompatProvider()
+    p.client = _client(lambda req: httpx.Response(400, text="invalid model name"))
+    with pytest.raises(RuntimeError, match="invalid model name"):
+        p.complete("sys", [{"role": "user", "content": "TEXT:\nhi"}], "m")
+    p.client = _client(lambda req: httpx.Response(400, json={"error": {"code": "tool_use_failed", "failed_generation": "garbage"}}))
+    with pytest.raises(RuntimeError):
+        p.complete("sys", [{"role": "user", "content": "TEXT:\nhi"}], "m")

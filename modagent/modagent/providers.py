@@ -26,6 +26,14 @@ class Provider:
 RETRY_STATUS = (429, 500, 502, 503, 529)
 
 
+class HTTPStatusError(RuntimeError):
+    """Non-retryable (or exhausted) HTTP failure; keeps the status and full body for callers that can recover."""
+
+    def __init__(self, message, status, body):
+        super().__init__(message)
+        self.status, self.body = status, body
+
+
 def _backoff(attempt: int, resp=None) -> float:
     wait = min(2 ** attempt, 20)
     if resp is not None:   # honour Retry-After when the server sends one
@@ -36,7 +44,7 @@ def _backoff(attempt: int, resp=None) -> float:
     return wait
 
 
-def _post_with_retry(client, url, headers, payload, retries=6):
+def _post_with_retry(client, url, headers, payload, retries=12):
     """POST with backoff on rate limits, 5xx and network errors (timeouts, resets, DNS).
     Raises RuntimeError that includes the response body, which is what explains a 400."""
     last = None
@@ -52,10 +60,11 @@ def _post_with_retry(client, url, headers, payload, retries=6):
             time.sleep(_backoff(attempt, r))
             continue
         if r.status_code >= 400:
-            raise RuntimeError(f"HTTP {r.status_code} from {url}: {r.text[:300]}")
+            raise HTTPStatusError(f"HTTP {r.status_code} from {url}: {r.text[:300]}", r.status_code, r.text)
         return r.json()
     if isinstance(last, httpx.Response):
-        raise RuntimeError(f"HTTP {last.status_code} from {url} after {retries} attempts: {last.text[:300]}")
+        raise HTTPStatusError(f"HTTP {last.status_code} from {url} after {retries} attempts: {last.text[:300]}",
+                              last.status_code, last.text)
     raise RuntimeError(f"request to {url} failed after {retries} attempts: {last!r}")
 
 
@@ -68,14 +77,36 @@ class OpenAICompatProvider(Provider):
         self.base = os.environ.get("MODAGENT_BASE_URL", "https://api.groq.com/openai/v1").rstrip("/")
         self.client = httpx.Client()
 
+    @staticmethod
+    def _native_tool_call_as_text(err: "HTTPStatusError"):
+        """Some models (e.g. gpt-oss on Groq) answer in their own native tool-call format even though we declare no
+        native tools; the server then rejects the generation with 400 `tool_use_failed` and returns what the model
+        tried to do in `failed_generation`. Translate that attempt into this agent's JSON tool protocol so the loop
+        can honour it. Returns None if the error is anything else. (Token usage is not reported for such a call.)"""
+        if err.status != 400 or "tool_use_failed" not in err.body:
+            return None
+        try:
+            call = json.loads(json.loads(err.body)["error"]["failed_generation"])
+            name = str(call["name"]).split(".")[-1]
+            args = call.get("arguments") or {}
+        except (ValueError, KeyError, TypeError, AttributeError):
+            return None
+        return json.dumps({"action": "tool", "tool": name, "args": args if isinstance(args, dict) else {}})
+
     def complete(self, system, messages, model, max_tokens=400):
         t0 = time.perf_counter()
-        data = _post_with_retry(
-            self.client, f"{self.base}/chat/completions",
-            {"Authorization": f"Bearer {self.key}"},
-            {"model": model, "temperature": 0, "max_tokens": max_tokens,
-             "messages": [{"role": "system", "content": system}] + messages},
-        )
+        try:
+            data = _post_with_retry(
+                self.client, f"{self.base}/chat/completions",
+                {"Authorization": f"Bearer {self.key}"},
+                {"model": model, "temperature": 0, "max_tokens": max_tokens,
+                 "messages": [{"role": "system", "content": system}] + messages},
+            )
+        except HTTPStatusError as e:
+            text = self._native_tool_call_as_text(e)
+            if text is None:
+                raise
+            return LLMResponse(text, 0, 0, time.perf_counter() - t0)
         u = data.get("usage", {})
         return LLMResponse(data["choices"][0]["message"]["content"], u.get("prompt_tokens", 0),
                            u.get("completion_tokens", 0), time.perf_counter() - t0)

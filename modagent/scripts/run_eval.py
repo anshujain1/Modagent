@@ -63,6 +63,8 @@ def main():
             if line.strip():
                 r = json.loads(line)
                 if "error" not in r:          # failed items are retried
+                    if prices:                # (re)price from the stored token counts
+                        r["cost_usd"] = cost_usd(r["in_tok"], r["out_tok"], prices)
                     done[r["id"]] = r
     ckpt.write_text("".join(json.dumps(r) + "\n" for r in done.values()))
     if done:
